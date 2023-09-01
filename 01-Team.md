@@ -14,4 +14,12 @@
 
 ***
 
-> hola
+## Repositorio Anterior
+* [https://github.com/egiam/BankArg-ISPC](https://github.com/egiam/BankArg-ISPC)
+
+## Videos Anteriores
+* (2022): [https://youtu.be/rN-Nq3JZeyk](https://youtu.be/rN-Nq3JZeyk)
+* (2023): [https://www.youtube.com/watch?v=ht3yoEX2-hU&t=7s](https://www.youtube.com/watch?v=ht3yoEX2-hU&t=7s)
+
+## Pagina Beta 2022
+* [https://egiam.github.io/BankArg-ISPC/front/index.html](https://egiam.github.io/BankArg-ISPC/front/index.html)
