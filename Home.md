@@ -5,8 +5,10 @@ Welcome to the BankArg-APP wiki!
 |Topic|Description|
 |---|---|
 |[Team](https://github.com/egiam/BankArg-APP/wiki/01-Team)|Integrantes del grupo|
-|[Sprints](https://github.com/egiam/BankArg-APP/wiki/02-Sprints)|Resumen de los Sprints|
-|[Dailys](https://github.com/egiam/BankArg-APP/wiki/03-Dailys)|Resumen de las Dailys|
-|[Proyecto](https://github.com/egiam/BankArg-APP/wiki/04-Proyecto)|Link al proyecto kanban|
+|[Sprint 0](https://github.com/egiam/BankArg-APP/wiki/02-Sprint-0)|Resumen del Sprint 0|
+|[Sprint 1](https://github.com/egiam/BankArg-APP/wiki/03-Sprint-1)|Resumen del Sprint 1|
+|[Sprint 2](https://github.com/egiam/BankArg-APP/wiki/04-Sprint-2)|Resumen del Sprint 2|
+|[Dailys](https://github.com/egiam/BankArg-APP/wiki/05-Dailys)|Resumen de las Dailys|
+|[Proyecto](https://github.com/egiam/BankArg-APP/wiki/06-Proyecto)|Link al proyecto kanban|
 
 ***
