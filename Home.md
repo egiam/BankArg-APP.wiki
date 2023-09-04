@@ -10,5 +10,6 @@ Welcome to the BankArg-APP wiki!
 |[Sprint 2](https://github.com/egiam/BankArg-APP/wiki/04-Sprint-2)|Resumen del Sprint 2|
 |[Dailys](https://github.com/egiam/BankArg-APP/wiki/05-Dailys)|Resumen de las Dailys|
 |[Proyecto](https://github.com/egiam/BankArg-APP/wiki/06-Proyecto)|Link al proyecto kanban|
+|[Requerimientos](https://github.com/egiam/BankArg-APP/wiki/07-Requerimientos)|Requerimientos Funcionales y No Funcionales|
 
 ***
