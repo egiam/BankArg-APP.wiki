@@ -1,6 +1,6 @@
 # **Sprint 1**
 
-**Sprint Goal:**
+**Sprint Goal: Completar todos los requisitos lo antes posible, comprendiendo y logrando realizar cada uno de manera excepcional**
 
 * Crear su propio DER y Modelo relacional para documentar las tablas en la DB.
 * Crear un Diagrama de Clases y Casos de Uso para facilitar el modelado en POO.
