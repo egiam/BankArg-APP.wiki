@@ -1,4 +1,4 @@
-## **Requerimientos Funcionales:**
+## **Requerimientos Funcionales (DEMO):**
 
 1. Inicio de Sesión y Registro de Usuario: 
 > * Los usuarios deben poder registrarse en la aplicación proporcionando información personal y de contacto.
@@ -38,7 +38,7 @@
 
 ***
 
-## **Requerimientos No Funcionales:**
+## **Requerimientos No Funcionales (DEMO):**
 
 1. Seguridad y Privacidad:
 > * La aplicación debe cumplir con los más altos estándares de seguridad para proteger la información sensible del cliente.
