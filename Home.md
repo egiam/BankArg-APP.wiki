@@ -11,5 +11,6 @@ Welcome to the BankArg-APP wiki!
 |[Dailys](https://github.com/egiam/BankArg-APP/wiki/05-Dailys)|Resumen de las Dailys|
 |[Proyecto](https://github.com/egiam/BankArg-APP/wiki/06-Proyecto)|Link al proyecto kanban|
 |[Requerimientos](https://github.com/egiam/BankArg-APP/wiki/07-Requerimientos)|Requerimientos Funcionales y No Funcionales|
+|[IEEE830](https://github.com/egiam/BankArg-APP/wiki/08-IEEE830)|Documentacion del IEEE830|
 
 ***
