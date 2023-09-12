@@ -23,3 +23,6 @@
 
 ## Pagina Beta 2022
 * [https://egiam.github.io/BankArg-ISPC/front/index.html](https://egiam.github.io/BankArg-ISPC/front/index.html)
+
+## IEEE830
+* [Drive](https://docs.google.com/document/d/1GP3mUcusSDJSBabNtAv_j24QICd07vWKgxNyWRG0tnY/edit?usp=drivesdk)
