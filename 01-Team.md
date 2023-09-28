@@ -8,7 +8,6 @@
 * Valentin Alterio - Email: [alteriovalentin01@gmail.com](mailto:alteriovalentin01@gmail.com) - Github: Valealterio
 * Silvana del Pilar Barea - Email: [silvanahousseini@gmail.com](mailto:silvanahousseini@gmail.com) - Github: recursosssbb
 * Joaquin Bonvechi - Email: [joacobonvechi2272002@gmail.com](mailto:joacobonvechi2272002@gmail.com) - GitHub: JoacoBonvechi
-* Orellana Gabriel Alejandro - Email: [gabi.ale.orellana@gmail.com](mailto:gabi.ale.orellana@gmail.com) - GitHub: Unbroken13
 * MILIAN Roberto Ariel - Email: [milianarieleam@gmail.com](mailto:milianarieleam@gmail.com) - GitHub: MilianAriel
 
 
