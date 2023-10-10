@@ -1,7 +1,6 @@
 
 ## Personal Involucrado
 
-* Soledad Peralta - Email [ssperaltaa@gmail.com](mailto:ssperaltaa@gmail.com) - GitHub: Ssperalta
 * Ezequiel Giampaoli - Email: [ezegiampaoli@gmail.com](mailto:ezegiampaoli@gmail.com) - GitHub: egiam
 * Mariana Trinidad Benegas - Email: [trinidadbenegas.estudio@gmail.com](mailto:trinidadbenegas.estudio@gmail.com) - Github: trinidadbenegas
 * Maria Laura Peralta - Email: [lali.635@gmail.com](mailto:lali.635@gmail.com) - Github: PeraltaMariaL-ISPC ([peraltaml.ispc@gmail.com](mailto:peraltaml.ispc@gmail.com))
