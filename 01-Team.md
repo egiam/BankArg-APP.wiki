@@ -33,3 +33,7 @@
 
 ## Video Demo Navgacion 
 * [https://www.youtube.com/watch?v=gYrCypQRQHs&t=18s](https://www.youtube.com/watch?v=gYrCypQRQHs&t=18s)
+
+## Casos de Prueba automatizados con Selenium
+Se trabajó sobre el sitio web https://www.saucedemo.com/, realizando 5 casos de prueba del login:
+* https://drive.google.com/file/d/1Q9ZL32cUeXCvk-MjsvOEhLSU_vXFrAHX/view?usp=sharing
