@@ -12,5 +12,6 @@ Welcome to the BankArg-APP wiki!
 |[Proyecto](https://github.com/egiam/BankArg-APP/wiki/06-Proyecto)|Link al proyecto kanban|
 |[Requerimientos](https://github.com/egiam/BankArg-APP/wiki/07-Requerimientos)|Requerimientos Funcionales y No Funcionales|
 |[IEEE830](https://github.com/egiam/BankArg-APP/wiki/08-IEEE830)|Documentacion del IEEE830|
+|[Testing](https://github.com/egiam/BankArg-APP/wiki/09-Testing)|Todo lo de testing del proyecto|
 
 ***
