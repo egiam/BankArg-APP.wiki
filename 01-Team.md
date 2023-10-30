@@ -9,6 +9,9 @@
 
 ***
 
+## Release V1.0
+* https://github.com/egiam/BankArg-APP/releases
+
 ## Repositorio Anterior
 * [https://github.com/egiam/BankArg-ISPC](https://github.com/egiam/BankArg-ISPC)
 
