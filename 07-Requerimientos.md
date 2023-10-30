@@ -66,5 +66,5 @@
 > * Debe proporcionarse documentación clara para los usuarios sobre cómo utilizar la aplicación.
 > * Los empleados y administradores deben recibir capacitación adecuada para brindar soporte a los clientes.
 
-8 Cumplimiento Normativo:
+8. Cumplimiento Normativo:
 > * La aplicación debe cumplir con todas las regulaciones bancarias y financieras aplicables en la jurisdicción en la que opera.
