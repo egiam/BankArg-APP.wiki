@@ -43,3 +43,6 @@ Se trabajó sobre el sitio web https://www.saucedemo.com/, realizando 5 casos de
 
 ## Video Accesibilidad
 * https://drive.google.com/file/d/14V0KGYr_Ks8LxnSK9O2djWtU8z715ri_/view?usp=sharing
+
+## Video Final
+* https://youtu.be/75mPLrZDANo?si=8oz2mLlpolV8Gb6l
